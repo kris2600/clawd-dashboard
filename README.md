@@ -4,6 +4,8 @@
 
 🔗 **在线访问**: https://kris2600.github.io/clawd-dashboard/
 
+⚡ **GitHub 仓库**: https://github.com/kris2600/clawd-dashboard
+
 ---
 
 ## 📊 功能特点
