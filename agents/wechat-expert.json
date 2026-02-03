@@ -1,0 +1,17 @@
+{
+  "id": "wechat-expert",
+  "name": "公众号专家 App 开发者",
+  "description": "负责 WeChat-Expert macOS App 的开发与构建",
+  "model": "kimi-code/kimi-for-coding",
+  "workspace": "/Users/kris2600/clawd/projects/wechat-expert-app",
+  "tasks": [
+    "Xcode 项目创建",
+    "SwiftUI 界面开发",
+    "Python 集成",
+    "构建与测试"
+  ],
+  "triggers": [
+    "用户指令开发 App",
+    "自动任务：完成 UI 实现"
+  ]
+}

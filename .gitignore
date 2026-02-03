@@ -1,0 +1,11 @@
+# Clawd
+node_modules/
+.DS_Store
+*.log
+.env
+config.json
+feishu-plugin/
+logs/
+*.pyc
+__pycache__/
+.clawdbot/

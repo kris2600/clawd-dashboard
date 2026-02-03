@@ -1,0 +1,964 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-02-03T08:51:40.683945",
+  "count": 52,
+  "skills": [
+    {
+      "id": "nano-pdf",
+      "name": "nano-pdf",
+      "description": "name: nano-pdf",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-pdf",
+      "tags": [
+        "skill"
+      ],
+      "category": "document",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.673640",
+      "updated_at": "2026-02-03T08:51:40.673640"
+    },
+    {
+      "id": "himalaya",
+      "name": "Himalaya Email CLI",
+      "description": "name: himalaya",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/himalaya",
+      "tags": [
+        "skill"
+      ],
+      "category": "communication",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.673871",
+      "updated_at": "2026-02-03T08:51:40.673871"
+    },
+    {
+      "id": "bear-notes",
+      "name": "Bear Notes",
+      "description": "name: bear-notes",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/bear-notes",
+      "tags": [
+        "skill"
+      ],
+      "category": "productivity",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.674024",
+      "updated_at": "2026-02-03T08:51:40.674024"
+    },
+    {
+      "id": "peekaboo",
+      "name": "Peekaboo",
+      "description": "name: peekaboo",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/peekaboo",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.674223",
+      "updated_at": "2026-02-03T08:51:40.674223"
+    },
+    {
+      "id": "model-usage",
+      "name": "Model usage",
+      "description": "name: model-usage",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/model-usage",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.674351",
+      "updated_at": "2026-02-03T08:51:40.674351"
+    },
+    {
+      "id": "blogwatcher",
+      "name": "blogwatcher",
+      "description": "name: blogwatcher",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/blogwatcher",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.674463",
+      "updated_at": "2026-02-03T08:51:40.674463"
+    },
+    {
+      "id": "discord",
+      "name": "Discord Actions",
+      "description": "name: discord",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/discord",
+      "tags": [
+        "skill"
+      ],
+      "category": "communication",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.674727",
+      "updated_at": "2026-02-03T08:51:40.674727"
+    },
+    {
+      "id": "coding-agent",
+      "name": "Coding Agent (bash-first)",
+      "description": "name: coding-agent",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/coding-agent",
+      "tags": [
+        "87",
+        "86",
+        "78",
+        "584",
+        "99"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.674989",
+      "updated_at": "2026-02-03T08:51:40.674989"
+    },
+    {
+      "id": "openhue",
+      "name": "OpenHue CLI",
+      "description": "name: openhue",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/openhue",
+      "tags": [
+        "3399ff"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.675114",
+      "updated_at": "2026-02-03T08:51:40.675114"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini CLI",
+      "description": "name: gemini",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gemini",
+      "tags": [
+        "skill"
+      ],
+      "category": "ai",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.675216",
+      "updated_at": "2026-02-03T08:51:40.675216"
+    },
+    {
+      "id": "gifgrep",
+      "name": "gifgrep",
+      "description": "name: gifgrep",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gifgrep",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.675334",
+      "updated_at": "2026-02-03T08:51:40.675334"
+    },
+    {
+      "id": "session-logs",
+      "name": "session-logs",
+      "description": "name: session-logs",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/session-logs",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.675485",
+      "updated_at": "2026-02-03T08:51:40.675485"
+    },
+    {
+      "id": "ordercli",
+      "name": "ordercli",
+      "description": "name: ordercli",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/ordercli",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.675606",
+      "updated_at": "2026-02-03T08:51:40.675606"
+    },
+    {
+      "id": "openai-whisper",
+      "name": "Whisper (CLI)",
+      "description": "name: openai-whisper",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/openai-whisper",
+      "tags": [
+        "skill"
+      ],
+      "category": "ai",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.675706",
+      "updated_at": "2026-02-03T08:51:40.675706"
+    },
+    {
+      "id": "spotify-player",
+      "name": "spogo / spotify_player",
+      "description": "name: spotify-player",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/spotify-player",
+      "tags": [
+        "skill"
+      ],
+      "category": "media",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.675818",
+      "updated_at": "2026-02-03T08:51:40.675818"
+    },
+    {
+      "id": "oracle",
+      "name": "oracle — best use",
+      "description": "name: oracle",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/oracle",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.675988",
+      "updated_at": "2026-02-03T08:51:40.675988"
+    },
+    {
+      "id": "summarize",
+      "name": "Summarize",
+      "description": "name: summarize",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/summarize",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.676110",
+      "updated_at": "2026-02-03T08:51:40.676110"
+    },
+    {
+      "id": "bluebubbles",
+      "name": "BlueBubbles plugin",
+      "description": "name: bluebubbles",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/bluebubbles",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.676233",
+      "updated_at": "2026-02-03T08:51:40.676233"
+    },
+    {
+      "id": "sherpa-onnx-tts",
+      "name": "sherpa-onnx-tts",
+      "description": "name: sherpa-onnx-tts",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/sherpa-onnx-tts",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.676369",
+      "updated_at": "2026-02-03T08:51:40.676369"
+    },
+    {
+      "id": "video-frames",
+      "name": "Video Frames (ffmpeg)",
+      "description": "name: video-frames",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/video-frames",
+      "tags": [
+        "skill"
+      ],
+      "category": "media",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.676470",
+      "updated_at": "2026-02-03T08:51:40.676470"
+    },
+    {
+      "id": "eightctl",
+      "name": "eightctl",
+      "description": "name: eightctl",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/eightctl",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.676570",
+      "updated_at": "2026-02-03T08:51:40.676570"
+    },
+    {
+      "id": "clawdhub",
+      "name": "ClawdHub CLI",
+      "description": "name: clawdhub",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/clawdhub",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.676665",
+      "updated_at": "2026-02-03T08:51:40.676665"
+    },
+    {
+      "id": "gog",
+      "name": "gog",
+      "description": "name: gog",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/gog",
+      "tags": [
+        "ff887c",
+        "5484ed",
+        "e1e1e1",
+        "`<strong>` for bold",
+        "`<ul>`/`<li>` for lists.",
+        "dc2127",
+        "ffb878",
+        "51b749",
+        "`<a href=\"url\">` for links",
+        "`<br>` for line breaks",
+        "dbadff",
+        "fbd75b",
+        "a4bdfc",
+        "`<p>` for paragraphs",
+        "`<em>` for italic",
+        "46d6db",
+        "7ae7bf"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.676836",
+      "updated_at": "2026-02-03T08:51:40.676836"
+    },
+    {
+      "id": "canvas",
+      "name": "Canvas Skill",
+      "description": "Display HTML content on connected OpenClaw nodes (Mac app, iOS, Android).",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/canvas",
+      "tags": [
+        "skill"
+      ],
+      "category": "system",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.676999",
+      "updated_at": "2026-02-03T08:51:40.676999"
+    },
+    {
+      "id": "notion",
+      "name": "notion",
+      "description": "name: notion",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/notion",
+      "tags": [
+        "skill"
+      ],
+      "category": "document",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.677158",
+      "updated_at": "2026-02-03T08:51:40.677158"
+    },
+    {
+      "id": "goplaces",
+      "name": "goplaces",
+      "description": "name: goplaces",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/goplaces",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.677267",
+      "updated_at": "2026-02-03T08:51:40.677267"
+    },
+    {
+      "id": "apple-reminders",
+      "name": "Apple Reminders CLI (remindctl)",
+      "description": "name: apple-reminders",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/apple-reminders",
+      "tags": [
+        "skill"
+      ],
+      "category": "productivity",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.677382",
+      "updated_at": "2026-02-03T08:51:40.677382"
+    },
+    {
+      "id": "imsg",
+      "name": "imsg",
+      "description": "name: imsg",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/imsg",
+      "tags": [
+        "skill"
+      ],
+      "category": "communication",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.677473",
+      "updated_at": "2026-02-03T08:51:40.677473"
+    },
+    {
+      "id": "skill-creator",
+      "name": "Skill Creator",
+      "description": "name: skill-creator",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/skill-creator",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.677815",
+      "updated_at": "2026-02-03T08:51:40.677815"
+    },
+    {
+      "id": "camsnap",
+      "name": "camsnap",
+      "description": "name: camsnap",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/camsnap",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.677910",
+      "updated_at": "2026-02-03T08:51:40.677910"
+    },
+    {
+      "id": "github",
+      "name": "GitHub Skill",
+      "description": "name: github",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/github",
+      "tags": [
+        "skill"
+      ],
+      "category": "development",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.678007",
+      "updated_at": "2026-02-03T08:51:40.678007"
+    },
+    {
+      "id": "bird",
+      "name": "bird 🐦",
+      "description": "name: bird",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/bird",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.678168",
+      "updated_at": "2026-02-03T08:51:40.678168"
+    },
+    {
+      "id": "food-order",
+      "name": "Food order (Foodora via ordercli)",
+      "description": "name: food-order",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/food-order",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.678280",
+      "updated_at": "2026-02-03T08:51:40.678280"
+    },
+    {
+      "id": "things-mac",
+      "name": "Things 3 CLI",
+      "description": "name: things-mac",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/things-mac",
+      "tags": [
+        "`things add \"call dentist\" --tags \"health",
+        "phone\"`"
+      ],
+      "category": "system",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.678414",
+      "updated_at": "2026-02-03T08:51:40.678414"
+    },
+    {
+      "id": "blucli",
+      "name": "blucli (blu)",
+      "description": "name: blucli",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/blucli",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.678511",
+      "updated_at": "2026-02-03T08:51:40.678511"
+    },
+    {
+      "id": "sonoscli",
+      "name": "Sonos CLI",
+      "description": "name: sonoscli",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/sonoscli",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.678607",
+      "updated_at": "2026-02-03T08:51:40.678607"
+    },
+    {
+      "id": "mcporter",
+      "name": "mcporter",
+      "description": "name: mcporter",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/mcporter",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.678708",
+      "updated_at": "2026-02-03T08:51:40.678708"
+    },
+    {
+      "id": "tmux",
+      "name": "tmux Skill (OpenClaw)",
+      "description": "name: tmux",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/tmux",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.678856",
+      "updated_at": "2026-02-03T08:51:40.678856"
+    },
+    {
+      "id": "openai-image-gen",
+      "name": "OpenAI Image Gen",
+      "description": "name: openai-image-gen",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/openai-image-gen",
+      "tags": [
+        "skill"
+      ],
+      "category": "ai",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.678985",
+      "updated_at": "2026-02-03T08:51:40.678985"
+    },
+    {
+      "id": "sag",
+      "name": "sag",
+      "description": "name: sag",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/sag",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.679099",
+      "updated_at": "2026-02-03T08:51:40.679099"
+    },
+    {
+      "id": "slack",
+      "name": "Slack Actions",
+      "description": "name: slack",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/slack",
+      "tags": [
+        "skill"
+      ],
+      "category": "communication",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.679220",
+      "updated_at": "2026-02-03T08:51:40.679220"
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "description": "name: weather",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/weather",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.679319",
+      "updated_at": "2026-02-03T08:51:40.679319"
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "description": "name: obsidian",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/obsidian",
+      "tags": [
+        "skill"
+      ],
+      "category": "document",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.679430",
+      "updated_at": "2026-02-03T08:51:40.679430"
+    },
+    {
+      "id": "trello",
+      "name": "Trello Skill",
+      "description": "name: trello",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/trello",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.679550",
+      "updated_at": "2026-02-03T08:51:40.679550"
+    },
+    {
+      "id": "wacli",
+      "name": "wacli",
+      "description": "name: wacli",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/wacli",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.679658",
+      "updated_at": "2026-02-03T08:51:40.679658"
+    },
+    {
+      "id": "songsee",
+      "name": "songsee",
+      "description": "name: songsee",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/songsee",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.679761",
+      "updated_at": "2026-02-03T08:51:40.679761"
+    },
+    {
+      "id": "apple-notes",
+      "name": "Apple Notes CLI",
+      "description": "name: apple-notes",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/apple-notes",
+      "tags": [
+        "skill"
+      ],
+      "category": "productivity",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.679867",
+      "updated_at": "2026-02-03T08:51:40.679867"
+    },
+    {
+      "id": "openai-whisper-api",
+      "name": "OpenAI Whisper API (curl)",
+      "description": "name: openai-whisper-api",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/openai-whisper-api",
+      "tags": [
+        "skill"
+      ],
+      "category": "ai",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.679963",
+      "updated_at": "2026-02-03T08:51:40.679963"
+    },
+    {
+      "id": "local-places",
+      "name": "📍 Local Places",
+      "description": "name: local-places",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/local-places",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.680081",
+      "updated_at": "2026-02-03T08:51:40.680081"
+    },
+    {
+      "id": "nano-banana-pro",
+      "name": "Nano Banana Pro (Gemini 3 Pro Image)",
+      "description": "name: nano-banana-pro",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/nano-banana-pro",
+      "tags": [
+        "skill"
+      ],
+      "category": "media",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.680180",
+      "updated_at": "2026-02-03T08:51:40.680180"
+    },
+    {
+      "id": "1password",
+      "name": "1Password CLI",
+      "description": "name: 1password",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/1password",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.680293",
+      "updated_at": "2026-02-03T08:51:40.680293"
+    },
+    {
+      "id": "voice-call",
+      "name": "Voice Call",
+      "description": "name: voice-call",
+      "location": "/Users/kris2600/.nvm/versions/node/v22.22.0/lib/node_modules/openclaw/skills/voice-call",
+      "tags": [
+        "skill"
+      ],
+      "category": "utility",
+      "docs": [
+        "SKILL.md"
+      ],
+      "dependencies": [],
+      "usage_count": 0,
+      "rating": 0.0,
+      "created_at": "2026-02-03T08:51:40.680387",
+      "updated_at": "2026-02-03T08:51:40.680387"
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clawd Project Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            opacity: 0.9;
+        }
+        
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .metric-card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        .metric-card h3 {
+            font-size: 2rem;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+        
+        .metric-card p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .section {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+        
+        .project-card {
+            border-left: 4px solid #667eea;
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            background: #f8f9fa;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .project-card.completed {
+            border-left-color: #28a745;
+        }
+        
+        .project-card.inprogress {
+            border-left-color: #ffc107;
+        }
+        
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .project-name {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: #333;
+        }
+        
+        .project-status {
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+        
+        .status-completed {
+            background: #d4edda;
+            color: #155724;
+        }
+        
+        .status-inprogress {
+            background: #fff3cd;
+            color: #856404;
+        }
+        
+        .project-meta {
+            display: flex;
+            gap: 20px;
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+        
+        .income {
+            color: #28a745;
+            font-weight: bold;
+        }
+        
+        .action-needed {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+        
+        .action-needed h4 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+        
+        .action-needed ol {
+            margin-left: 20px;
+        }
+        
+        .action-needed li {
+            margin: 8px 0;
+        }
+        
+        .todo-list {
+            list-style: none;
+        }
+        
+        .todo-item {
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            background: #f8f9fa;
+            border-left: 4px solid;
+        }
+        
+        .todo-high {
+            border-left-color: #dc3545;
+        }
+        
+        .todo-medium {
+            border-left-color: #ffc107;
+        }
+        
+        .todo-low {
+            border-left-color: #28a745;
+        }
+        
+        .todo-title {
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .todo-meta {
+            color: #666;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+        
+        .todo-action {
+            color: #555;
+            margin-top: 5px;
+            font-style: italic;
+        }
+        
+        .quick-links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .quick-link {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #333;
+            transition: transform 0.2s;
+        }
+        
+        .quick-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .quick-link h4 {
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+        
+        .code-block {
+            background: #f4f4f4;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: monospace;
+            margin: 10px 0;
+            overflow-x: auto;
+        }
+        
+        .button {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin: 5px;
+            transition: background 0.3s;
+        }
+        
+        .button:hover {
+            background: #5568d3;
+        }
+        
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            padding: 20px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Clawd Project Dashboard</h1>
+            <p>项目管理仪表盘 - 查看进度、待办事项和下一步行动</p>
+        </header>
+        
+        <!-- Metrics -->
+        <div class="metrics">
+            <div class="metric-card">
+                <h3>5</h3>
+                <p>总项目数</p>
+            </div>
+            <div class="metric-card">
+                <h3>3</h3>
+                <p>已完成</p>
+            </div>
+            <div class="metric-card">
+                <h3>2</h3>
+                <p>进行中</p>
+            </div>
+            <div class="metric-card">
+                <h3>$650-3700</h3>
+                <p>月收入潜力</p>
+            </div>
+        </div>
+        
+        <!-- Action Needed -->
+        <div class="section">
+            <h2>🔥 需要你立即执行</h2>
+            <div class="action-needed">
+                <h4>⚡ 最快产生收入的路径 (5分钟)</h4>
+                <ol>
+                    <li>创建 <a href="https://afdian.net" target="_blank">爱发电</a> 账户 (2分钟) - 中国用户捐赠</li>
+                    <li>创建 <a href="https://www.buymeacoffee.com" target="_blank">BuyMeACoffee</a> 账户 (2分钟) - 国际用户捐赠</li>
+                    <li>更新 README 中的捐赠链接 (1分钟)</li>
+                </ol>
+                <p><strong>预期:</strong> 24小时内开始产生下载和捐赠收入</p>
+            </div>
+        </div>
+        
+        <!-- Projects -->
+        <div class="section">
+            <h2>📁 项目状态</h2>
+            
+            <div class="project-card completed">
+                <div class="project-header">
+                    <span class="project-name">Anti-Sleep</span>
+                    <span class="project-status status-completed">✅ 已发布</span>
+                </div>
+                <div class="project-meta">
+                    <span>优先级: Low</span>
+                    <span>进度: 100%</span>
+                    <span class="income">💰 $150-700/月</span>
+                </div>
+                <p><strong>下一步:</strong> 创建捐赠账户 (BuyMeACoffee/爱发电)</p>
+                <p><strong>位置:</strong> <code>~/Desktop/AntiSleep</code></p>
+                <p><a href="https://github.com/kris2600/AntiSleep/releases" target="_blank">GitHub Release</a></p>
+            </div>
+            
+            <div class="project-card completed">
+                <div class="project-header">
+                    <span class="project-name">WeChat-Expert-App</span>
+                    <span class="project-status status-completed">✅ 可运行</span>
+                </div>
+                <div class="project-meta">
+                    <span>优先级: High</span>
+                    <span>进度: 90%</span>
+                    <span class="income">💰 $500-2500/月</span>
+                </div>
+                <p><strong>下一步:</strong> 注册 Apple Developer ($99/年) 并上架 App Store</p>
+                <p><strong>位置:</strong> <code>~/Projects/WeChat-Expert-App</code></p>
+                <div class="code-block">cd ~/Projects/WeChat-Expert-App<br>./run.sh</div>
+            </div>
+            
+            <div class="project-card completed">
+                <div class="project-header">
+                    <span class="project-name">Knowledge-Hub</span>
+                    <span class="project-status status-completed">✅ 已完成</span>
+                </div>
+                <div class="project-meta">
+                    <span>优先级: High</span>
+                    <span>进度: 100%</span>
+                    <span>52 Skills 已索引</span>
+                </div>
+                <p><strong>下一步:</strong> 已可用，等待共享协议开发</p>
+                <p><strong>位置:</strong> <code>~/clawd/projects/openclaw-knowledge-hub</code></p>
+                <div class="code-block">cd ~/clawd/projects/openclaw-knowledge-hub<br>./hub.sh</div>
+            </div>
+            
+            <div class="project-card inprogress">
+                <div class="project-header">
+                    <span class="project-name">WeChat-Publisher</span>
+                    <span class="project-status status-inprogress">🔄 运行中</span>
+                </div>
+                <div class="project-meta">
+                    <span>优先级: Medium</span>
+                    <span>进度: 80%</span>
+                    <span class="income">💰 $0-200/月</span>
+                </div>
+                <p><strong>下一步:</strong> 接入公众号 API 实现完全自动化</p>
+                <p><strong>位置:</strong> <code>~/Projects/WeChat-Publisher</code></p>
+            </div>
+            
+            <div class="project-card inprogress">
+                <div class="project-header">
+                    <span class="project-name">Moltbook</span>
+                    <span class="project-status status-inprogress">🔄 探索中</span>
+                </div>
+                <div class="project-meta">
+                    <span>优先级: Low</span>
+                    <span>进度: 40%</span>
+                    <span class="income">💰 $0-500/月 (长期)</span>
+                </div>
+                <p><strong>下一步:</strong> 发布项目介绍帖，开始社区互动</p>
+                <p><strong>位置:</strong> <code>~/clawd/projects/moltbook</code></p>
+            </div>
+        </div>
+        
+        <!-- Todos -->
+        <div class="section">
+            <h2>✅ 待办事项</h2>
+            
+            <h3 style="color: #dc3545; margin: 20px 0 10px 0;">🔴 高优先级 (立即执行)</h3>
+            <ul class="todo-list">
+                <li class="todo-item todo-high">
+                    <div class="todo-title">创建 BuyMeACoffee 账户</div>
+                    <div class="todo-meta">项目: Anti-Sleep | 时间: 2分钟</div>
+                    <div class="todo-action">💡 访问 https://www.buymeacoffee.com</div>
+                </li>
+                <li class="todo-item todo-high">
+                    <div class="todo-title">创建爱发电账户</div>
+                    <div class="todo-meta">项目: Anti-Sleep | 时间: 2分钟</div>
+                    <div class="todo-action">💡 访问 https://afdian.net</div>
+                </li>
+                <li class="todo-item todo-high">
+                    <div class="todo-title">更新 README 捐赠链接</div>
+                    <div class="todo-meta">项目: Anti-Sleep | 时间: 1分钟</div>
+                    <div class="todo-action">💡 替换 placeholder 为真实链接</div>
+                </li>
+                <li class="todo-item todo-high">
+                    <div class="todo-title">注册 Apple Developer</div>
+                    <div class="todo-meta">项目: WeChat-Expert | 时间: 10分钟</div>
+                    <div class="todo-action">💡 访问 https://developer.apple.com ($99/年)</div>
+                </li>
+            </ul>
+            
+            <h3 style="color: #ffc107; margin: 20px 0 10px 0;">🟡 中优先级 (本周)</h3>
+            <ul class="todo-list">
+                <li class="todo-item todo-medium">
+                    <div class="todo-title">V2EX 发帖推广 Anti-Sleep</div>
+                    <div class="todo-meta">项目: Anti-Sleep | 时间: 5分钟</div>
+                    <div class="todo-action">💡 复制 backlog/v2ex-promotion.md 发布</div>
+                </li>
+                <li class="todo-item todo-medium">
+                    <div class="todo-title">Twitter 分享</div>
+                    <div class="todo-meta">项目: Anti-Sleep | 时间: 5分钟</div>
+                    <div class="todo-action">💡 复制 backlog/twitter-promotion.md 发布</div>
+                </li>
+                <li class="todo-item todo-medium">
+                    <div class="todo-title">App Store 上架准备</div>
+                    <div class="todo-meta">项目: WeChat-Expert | 时间: 2小时</div>
+                    <div class="todo-action">💡 按 backlog/app-store-checklist.md 执行</div>
+                </li>
+            </ul>
+            
+            <h3 style="color: #28a745; margin: 20px 0 10px 0;">🟢 低优先级 (有空时)</h3>
+            <ul class="todo-list">
+                <li class="todo-item todo-low">
+                    <div class="todo-title">Moltbook 社区互动</div>
+                    <div class="todo-meta">项目: Moltbook | 时间: 30分钟/天</div>
+                    <div class="todo-action">💡 按 projects/moltbook/community-strategy.md 执行</div>
+                </li>
+            </ul>
+        </div>
+        
+        <!-- Quick Links -->
+        <div class="section">
+            <h2>🔗 快速链接</h2>
+            <div class="quick-links">
+                <a href="file:///Users/kris2600/clawd/projects" class="quick-link">
+                    <h4>📁 项目目录</h4>
+                    <p>查看所有项目文件</p>
+                </a>
+                <a href="file:///Users/kris2600/clawd/memory" class="quick-link">
+                    <h4>📝 记忆库</h4>
+                    <p>查看每日日志</p>
+                </a>
+                <a href="file:///Users/kris2600/clawd/backlog" class="quick-link">
+                    <h4>✅ 待办事项</h4>
+                    <p>详细任务清单</p>
+                </a>
+                <a href="https://github.com/kris2600/AntiSleep/releases" class="quick-link" target="_blank">
+                    <h4>📦 Anti-Sleep Release</h4>
+                    <p>GitHub 发布页面</p>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Commands -->
+        <div class="section">
+            <h2>⌨️ 常用命令</h2>
+            
+            <h4>启动项目</h4>
+            <div class="code-block">
+                # Knowledge Hub<br>
+                cd ~/clawd/projects/openclaw-knowledge-hub && ./hub.sh<br><br>
+                
+                # WeChat-Expert App<br>
+                cd ~/Projects/WeChat-Expert-App && ./run.sh<br><br>
+                
+                # Dashboard (Web 界面)<br>
+                cd ~/clawd && ./launch-dashboard.sh
+            </div>
+            
+            <h4>知识库操作</h4>
+            <div class="code-block">
+                # 搜索技能<br>
+                python3 src/enhanced.py search pdf<br><br>
+                
+                # 查看统计<br>
+                python3 src/enhanced.py stats<br><br>
+                
+                # 获取推荐<br>
+                python3 src/recommender.py recommend "edit PDF"
+            </div>
+        </div>
+        
+        <!-- Weekly Plan -->
+        <div class="section">
+            <h2>📅 本周行动计划</h2>
+            
+            <h4>周一 (今天)</h4>
+            <ul style="margin-left: 20px; margin-bottom: 15px;">
+                <li>✅ 创建捐赠账户</li>
+                <li>✅ 更新 README 捐赠链接</li>
+                <li>⬜ V2EX 发帖推广</li>
+            </ul>
+            
+            <h4>周二</h4>
+            <ul style="margin-left: 20px; margin-bottom: 15px;">
+                <li>⬜ Twitter 分享</li>
+                <li>⬜ 监控下载数据</li>
+                <li>⬜ 注册 Apple Developer</li>
+            </ul>
+            
+            <h4>周三-周四</h4>
+            <ul style="margin-left: 20px; margin-bottom: 15px;">
+                <li>⬜ App Store 上架准备</li>
+                <li>⬜ 截图和元数据准备</li>
+            </ul>
+            
+            <h4>周五</h4>
+            <ul style="margin-left: 20px; margin-bottom: 15px;">
+                <li>⬜ 提交 App Store 审核</li>
+                <li>⬜ Moltbook 社区互动</li>
+            </ul>
+        </div>
+        
+        <footer>
+            <p>🤖 Clawd Project Dashboard v1.0 | 最后更新: 2026-02-03</p>
+            <p>
+                <a href="#" class="button" onclick="location.reload()">🔄 刷新页面</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>

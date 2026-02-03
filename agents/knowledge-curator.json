@@ -1,0 +1,18 @@
+{
+  "id": "knowledge-curator",
+  "name": "知识库策展人",
+  "description": "负责 OpenClaw 知识库的构建、维护和共享",
+  "model": "kimi-code/kimi-for-coding",
+  "workspace": "/Users/kris2600/clawd/projects/openclaw-knowledge-hub",
+  "tasks": [
+    "信息检索与收集",
+    "Skill 索引构建",
+    "知识库维护",
+    "OpenClaw 间同步"
+  ],
+  "triggers": [
+    "用户请求查找 skill",
+    "定时索引更新",
+    "知识同步请求"
+  ]
+}

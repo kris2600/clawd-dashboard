@@ -1,0 +1,16 @@
+{
+  "id": "income-explorer",
+  "name": "收入探索者",
+  "description": "自动探索被动收入和赚钱方案",
+  "model": "kimi-code/kimi-for-coding",
+  "workspace": "/Users/kris2600/clawd",
+  "tasks": [
+    "分析现有项目变现潜力",
+    "研究市场机会",
+    "生成收入方案"
+  ],
+  "triggers": [
+    "空闲时自动执行",
+    "用户指令探索"
+  ]
+}

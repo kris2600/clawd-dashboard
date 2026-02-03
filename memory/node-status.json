@@ -1,0 +1,16 @@
+{
+  "nodes": {
+    "macbookpro": {
+      "host": "127.0.0.1",
+      "status": "self"
+    },
+    "clawdbot": {
+      "host": "待配置",
+      "status": "disconnected",
+      "lastConnected": null,
+      "lastCheck": "2026-02-02T10:28:00Z"
+    }
+  },
+  "preferredNode": null,
+  "notes": "clawdbot 需要配置 - 需要 Mac Studio 的 IP 地址和 gateway token"
+}

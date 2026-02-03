@@ -1,0 +1,16 @@
+{
+  "id": "moltbook-explorer",
+  "name": "Moltbook 探索者",
+  "description": "探索 Moltbook 社区，建立社交网络，寻找机会",
+  "model": "kimi-code/kimi-for-coding",
+  "workspace": "/Users/kris2600/clawd/projects/moltbook",
+  "tasks": [
+    "社区互动",
+    "内容发布",
+    "机会探索"
+  ],
+  "triggers": [
+    "定时检查社区",
+    "发现 interesting 帖子"
+  ]
+}

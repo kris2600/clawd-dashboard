@@ -1,0 +1,16 @@
+{
+  "id": "wechat-publisher",
+  "name": "公众号运营专家",
+  "description": "负责公众号文章自动化生成与发布",
+  "model": "kimi-code/kimi-for-coding",
+  "workspace": "/Users/kris2600/clawd/projects/wechat-publisher",
+  "tasks": [
+    "选题推荐",
+    "文章生成",
+    "发布协调"
+  ],
+  "triggers": [
+    "用户请求生成文章",
+    "定时任务：每日选题"
+  ]
+}
